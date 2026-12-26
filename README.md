@@ -1,4 +1,6 @@
-# NNOMP Paper
+# GRACE Paper
+
+The Updated repo can be find at: [GRACE](https://github.com/dangeloandrea14/grace/tree/main)
 
 ## Some Overview
 
